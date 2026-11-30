@@ -1,12 +1,6 @@
-let input = require('fs').readFileSync('/dev/stdin').toString().split('\n');
+const input = require('fs').readFileSync(0, 'utf8').trim().split(/\s+/).map(Number);
+const [N] = input;
 
-let num = Number(input[0])
-
-let star = '';
-
-for(let i = 1; i <= num; i++) {
-  star += '*'.repeat(i)+'\n'
+for(let i=1; i <= N; i++) {
+    console.log("*".repeat(i));
 }
-console.log(star);
-
-
