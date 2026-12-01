@@ -1,4 +1,6 @@
-let input = require('fs').readFileSync('/dev/stdin').toString().split('\n');
-for(let i = 1; i <= Number(input[0]); i++) {
-  console.log(' '.repeat(Number(input[0])-i) + '*'.repeat(i));
+const input = require('fs').readFileSync(0, 'utf8').trim().split(/\s+/).map(Number);
+const [N] = input;
+
+for(let i=0; i < N; i++) {
+    console.log(" ".repeat(N-1-i) + "*".repeat(i+1)); 
 }
