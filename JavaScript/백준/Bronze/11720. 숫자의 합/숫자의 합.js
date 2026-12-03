@@ -1,2 +1,8 @@
-let input = require('fs').readFileSync('/dev/stdin').toString().split('\n');
-console.log(input[1].split("").reduce((a,b) => a+Number(b),0))
+const input = require('fs').readFileSync(0, 'utf8').trim().split(/\s+/);
+
+let num = 0;
+for(let i = 0; i < input[1].length; i++) {
+  num += Number(input[1][i]);
+}
+
+console.log(num);
